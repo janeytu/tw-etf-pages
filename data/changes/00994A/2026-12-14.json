@@ -1,0 +1,95 @@
+{
+  "etf_ticker": "00994A",
+  "as_of_date": "2026-12-14",
+  "prev_as_of_date": "2026-12-11",
+  "compared_at": "2026-12-15T14:02:22+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 4,
+    "decrease": 1,
+    "full_exit": 2
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2395",
+      "stock_name": "研華",
+      "prev_shares": 12000,
+      "curr_shares": 22000,
+      "shares_delta": 10000,
+      "prev_weight_pct": 0.32,
+      "curr_weight_pct": 0.6,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦科技",
+      "prev_shares": 42000,
+      "curr_shares": 51000,
+      "shares_delta": 9000,
+      "prev_weight_pct": 2.63,
+      "curr_weight_pct": 3.41,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3653",
+      "stock_name": "健策",
+      "prev_shares": 29000,
+      "curr_shares": 32000,
+      "shares_delta": 3000,
+      "prev_weight_pct": 5.57,
+      "curr_weight_pct": 6.5,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "5274",
+      "stock_name": "信驊科技",
+      "prev_shares": 2000,
+      "curr_shares": 3000,
+      "shares_delta": 1000,
+      "prev_weight_pct": 0.87,
+      "curr_weight_pct": 1.34,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "prev_shares": 237000,
+      "curr_shares": 137000,
+      "shares_delta": -100000,
+      "prev_weight_pct": 2.15,
+      "curr_weight_pct": 1.12,
+      "streak_days": 2
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "6274",
+      "stock_name": "台燿",
+      "prev_shares": 23000,
+      "curr_shares": 0,
+      "shares_delta": -23000,
+      "prev_weight_pct": 0.56,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3167",
+      "stock_name": "大量",
+      "prev_shares": 14000,
+      "curr_shares": 0,
+      "shares_delta": -14000,
+      "prev_weight_pct": 0.32,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
