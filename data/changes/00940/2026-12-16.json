@@ -1,0 +1,154 @@
+{
+  "etf_ticker": "00940",
+  "as_of_date": "2026-12-16",
+  "prev_as_of_date": "2026-12-15",
+  "compared_at": "2026-12-17T03:16:04+08:00",
+  "source": "yuanta",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 6,
+    "decrease": 7,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2887",
+      "stock_name": "台新新光金",
+      "prev_shares": 22090520,
+      "curr_shares": 23142520,
+      "shares_delta": 1052000,
+      "prev_weight_pct": 1.23,
+      "curr_weight_pct": 1.27,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2027",
+      "stock_name": "大成鋼",
+      "prev_shares": 36045000,
+      "curr_shares": 36282000,
+      "shares_delta": 237000,
+      "prev_weight_pct": 3.0,
+      "curr_weight_pct": 2.99,
+      "streak_days": 4
+    },
+    {
+      "stock_code": "6139",
+      "stock_name": "亞翔",
+      "prev_shares": 2790000,
+      "curr_shares": 2821000,
+      "shares_delta": 31000,
+      "prev_weight_pct": 2.71,
+      "curr_weight_pct": 2.85,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "3030",
+      "stock_name": "德律",
+      "prev_shares": 3568000,
+      "curr_shares": 3597000,
+      "shares_delta": 29000,
+      "prev_weight_pct": 1.3,
+      "curr_weight_pct": 1.35,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "5536",
+      "stock_name": "聖暉*",
+      "prev_shares": 1475000,
+      "curr_shares": 1498000,
+      "shares_delta": 23000,
+      "prev_weight_pct": 1.78,
+      "curr_weight_pct": 1.85,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "6691",
+      "stock_name": "洋基工程",
+      "prev_shares": 2040000,
+      "curr_shares": 2052000,
+      "shares_delta": 12000,
+      "prev_weight_pct": 2.08,
+      "curr_weight_pct": 2.05,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3045",
+      "stock_name": "台灣大",
+      "prev_shares": 9923000,
+      "curr_shares": 9694000,
+      "shares_delta": -229000,
+      "prev_weight_pct": 2.47,
+      "curr_weight_pct": 2.34,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "4904",
+      "stock_name": "遠傳",
+      "prev_shares": 9924000,
+      "curr_shares": 9710000,
+      "shares_delta": -214000,
+      "prev_weight_pct": 2.03,
+      "curr_weight_pct": 1.88,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2881",
+      "stock_name": "富邦金",
+      "prev_shares": 6509900,
+      "curr_shares": 6373900,
+      "shares_delta": -136000,
+      "prev_weight_pct": 1.45,
+      "curr_weight_pct": 1.46,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "1216",
+      "stock_name": "統一",
+      "prev_shares": 19862000,
+      "curr_shares": 19803000,
+      "shares_delta": -59000,
+      "prev_weight_pct": 2.96,
+      "curr_weight_pct": 2.86,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "1319",
+      "stock_name": "東陽",
+      "prev_shares": 8388000,
+      "curr_shares": 8342000,
+      "shares_delta": -46000,
+      "prev_weight_pct": 1.12,
+      "curr_weight_pct": 1.1,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3034",
+      "stock_name": "聯詠",
+      "prev_shares": 2790000,
+      "curr_shares": 2756000,
+      "shares_delta": -34000,
+      "prev_weight_pct": 2.26,
+      "curr_weight_pct": 2.21,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3293",
+      "stock_name": "鈊象",
+      "prev_shares": 2241000,
+      "curr_shares": 2237000,
+      "shares_delta": -4000,
+      "prev_weight_pct": 3.36,
+      "curr_weight_pct": 3.33,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

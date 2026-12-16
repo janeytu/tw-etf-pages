@@ -1,0 +1,417 @@
+{
+  "etf_ticker": "00991A",
+  "as_of_date": "2026-12-16",
+  "source": "fh_excel",
+  "fetched_at": "2026-12-17T03:15:29+08:00",
+  "raw_file": "00991A_2026-12-17_fh.xlsx",
+  "raw_file_hash": "32468b9a7f7ea2453558ee7f1fb25f31c7ceb0eb5fe43e8387a60aceaae23bc6",
+  "holdings_count": 50,
+  "placeholder_count": 14,
+  "meta": {
+    "nav_total_raw": "51,180,222,154",
+    "units_raw": "4,561,916,000",
+    "nav_pu_raw": "11.22"
+  },
+  "holdings": [
+    {
+      "stock_code": "2330",
+      "stock_name": "台灣積體",
+      "shares": 4000000,
+      "weight_pct": 15.787,
+      "is_placeholder": false,
+      "market_value": 8080000000.0
+    },
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電子",
+      "shares": 1450000,
+      "weight_pct": 10.695,
+      "is_placeholder": false,
+      "market_value": 5473750000.0
+    },
+    {
+      "stock_code": "2454",
+      "stock_name": "聯發科技",
+      "shares": 1250000,
+      "weight_pct": 8.573,
+      "is_placeholder": false,
+      "market_value": 4387500000.0
+    },
+    {
+      "stock_code": "3017",
+      "stock_name": "奇鋐科技",
+      "shares": 1800000,
+      "weight_pct": 8.3,
+      "is_placeholder": false,
+      "market_value": 4248000000.0
+    },
+    {
+      "stock_code": "3037",
+      "stock_name": "欣興電子",
+      "shares": 5800000,
+      "weight_pct": 6.766,
+      "is_placeholder": false,
+      "market_value": 3462600000.0
+    },
+    {
+      "stock_code": "2059",
+      "stock_name": "川湖科技",
+      "shares": 550000,
+      "weight_pct": 6.072,
+      "is_placeholder": false,
+      "market_value": 3107500000.0
+    },
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞塑膠",
+      "shares": 15000000,
+      "weight_pct": 5.744,
+      "is_placeholder": false,
+      "market_value": 2940000000.0
+    },
+    {
+      "stock_code": "3653",
+      "stock_name": "健策精密",
+      "shares": 480000,
+      "weight_pct": 4.694,
+      "is_placeholder": false,
+      "market_value": 2402400000.0
+    },
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦科技",
+      "shares": 1400000,
+      "weight_pct": 4.65,
+      "is_placeholder": false,
+      "market_value": 2380000000.0
+    },
+    {
+      "stock_code": "3711",
+      "stock_name": "日月光投",
+      "shares": 4800000,
+      "weight_pct": 4.614,
+      "is_placeholder": false,
+      "market_value": 2361600000.0
+    },
+    {
+      "stock_code": "5274",
+      "stock_name": "信驊科技",
+      "shares": 175500,
+      "weight_pct": 3.998,
+      "is_placeholder": false,
+      "market_value": 2046330000.0
+    },
+    {
+      "stock_code": "3189",
+      "stock_name": "景碩科技",
+      "shares": 5000000,
+      "weight_pct": 3.966,
+      "is_placeholder": false,
+      "market_value": 2030000000.0
+    },
+    {
+      "stock_code": "6223",
+      "stock_name": "旺矽科技",
+      "shares": 500000,
+      "weight_pct": 3.722,
+      "is_placeholder": false,
+      "market_value": 1905000000.0
+    },
+    {
+      "stock_code": "8046",
+      "stock_name": "南亞電路",
+      "shares": 3600000,
+      "weight_pct": 3.538,
+      "is_placeholder": false,
+      "market_value": 1810800000.0
+    },
+    {
+      "stock_code": "3529",
+      "stock_name": "力旺電子",
+      "shares": 300000,
+      "weight_pct": 2.063,
+      "is_placeholder": false,
+      "market_value": 1056000000.0
+    },
+    {
+      "stock_code": "2395",
+      "stock_name": "研華股份",
+      "shares": 500000,
+      "weight_pct": 0.671,
+      "is_placeholder": false,
+      "market_value": 343500000.0
+    },
+    {
+      "stock_code": "2313",
+      "stock_name": "華通電腦",
+      "shares": 1900000,
+      "weight_pct": 0.646,
+      "is_placeholder": false,
+      "market_value": 330600000.0
+    },
+    {
+      "stock_code": "3293",
+      "stock_name": "鈊象電子",
+      "shares": 190000,
+      "weight_pct": 0.296,
+      "is_placeholder": false,
+      "market_value": 151430000.0
+    },
+    {
+      "stock_code": "6669",
+      "stock_name": "緯穎科技",
+      "shares": 100000,
+      "weight_pct": 0.294,
+      "is_placeholder": false,
+      "market_value": 150500000.0
+    },
+    {
+      "stock_code": "2603",
+      "stock_name": "長榮海運",
+      "shares": 600000,
+      "weight_pct": 0.285,
+      "is_placeholder": false,
+      "market_value": 146100000.0
+    },
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電子",
+      "shares": 150000,
+      "weight_pct": 0.285,
+      "is_placeholder": false,
+      "market_value": 145650000.0
+    },
+    {
+      "stock_code": "2618",
+      "stock_name": "長榮航空",
+      "shares": 3000000,
+      "weight_pct": 0.26,
+      "is_placeholder": false,
+      "market_value": 133050000.0
+    },
+    {
+      "stock_code": "2404",
+      "stock_name": "漢唐集成",
+      "shares": 150000,
+      "weight_pct": 0.253,
+      "is_placeholder": false,
+      "market_value": 129300000.0
+    },
+    {
+      "stock_code": "1477",
+      "stock_name": "聚陽實業",
+      "shares": 400000,
+      "weight_pct": 0.216,
+      "is_placeholder": false,
+      "market_value": 110400000.0
+    },
+    {
+      "stock_code": "1476",
+      "stock_name": "儒鴻企業",
+      "shares": 270000,
+      "weight_pct": 0.204,
+      "is_placeholder": false,
+      "market_value": 104355000.0
+    },
+    {
+      "stock_code": "6446",
+      "stock_name": "藥華醫藥",
+      "shares": 1000,
+      "weight_pct": 0.002,
+      "is_placeholder": true,
+      "market_value": 1220000.0
+    },
+    {
+      "stock_code": "2881",
+      "stock_name": "富邦金融",
+      "shares": 9000,
+      "weight_pct": 0.002,
+      "is_placeholder": false,
+      "market_value": 1102500.0
+    },
+    {
+      "stock_code": "2317",
+      "stock_name": "鴻海精密",
+      "shares": 5000,
+      "weight_pct": 0.002,
+      "is_placeholder": false,
+      "market_value": 1060000.0
+    },
+    {
+      "stock_code": "2382",
+      "stock_name": "廣達電腦",
+      "shares": 4000,
+      "weight_pct": 0.002,
+      "is_placeholder": false,
+      "market_value": 1056000.0
+    },
+    {
+      "stock_code": "3231",
+      "stock_name": "緯創資通",
+      "shares": 7000,
+      "weight_pct": 0.002,
+      "is_placeholder": false,
+      "market_value": 1001000.0
+    },
+    {
+      "stock_code": "5347",
+      "stock_name": "世界先進",
+      "shares": 8000,
+      "weight_pct": 0.002,
+      "is_placeholder": false,
+      "market_value": 892000.0
+    },
+    {
+      "stock_code": "2882",
+      "stock_name": "國泰金融",
+      "shares": 9000,
+      "weight_pct": 0.002,
+      "is_placeholder": false,
+      "market_value": 817200.0
+    },
+    {
+      "stock_code": "2885",
+      "stock_name": "元大金融",
+      "shares": 9360,
+      "weight_pct": 0.001,
+      "is_placeholder": false,
+      "market_value": 514800.0
+    },
+    {
+      "stock_code": "2891",
+      "stock_name": "中國信託",
+      "shares": 9000,
+      "weight_pct": 0.001,
+      "is_placeholder": false,
+      "market_value": 491400.0
+    },
+    {
+      "stock_code": "3044",
+      "stock_name": "健鼎科技",
+      "shares": 1000,
+      "weight_pct": 0.001,
+      "is_placeholder": true,
+      "market_value": 495000.0
+    },
+    {
+      "stock_code": "2855",
+      "stock_name": "統一綜合",
+      "shares": 9000,
+      "weight_pct": 0.001,
+      "is_placeholder": false,
+      "market_value": 427500.0
+    },
+    {
+      "stock_code": "2880",
+      "stock_name": "華南金融",
+      "shares": 8090,
+      "weight_pct": 0.001,
+      "is_placeholder": false,
+      "market_value": 315510.0
+    },
+    {
+      "stock_code": "2408",
+      "stock_name": "南亞科技",
+      "shares": 1000,
+      "weight_pct": 0.001,
+      "is_placeholder": true,
+      "market_value": 300000.0
+    },
+    {
+      "stock_code": "2887",
+      "stock_name": "台新新光",
+      "shares": 8000,
+      "weight_pct": 0.0,
+      "is_placeholder": false,
+      "market_value": 234800.0
+    },
+    {
+      "stock_code": "2474",
+      "stock_name": "可成科技",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 207500.0
+    },
+    {
+      "stock_code": "2912",
+      "stock_name": "統一超商",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 202500.0
+    },
+    {
+      "stock_code": "2412",
+      "stock_name": "中華電信",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 173500.0
+    },
+    {
+      "stock_code": "3045",
+      "stock_name": "台灣大哥",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 129500.0
+    },
+    {
+      "stock_code": "4904",
+      "stock_name": "遠傳電信",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 104000.0
+    },
+    {
+      "stock_code": "2615",
+      "stock_name": "萬海航運",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 93000.0
+    },
+    {
+      "stock_code": "2609",
+      "stock_name": "陽明海運",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 55700.0
+    },
+    {
+      "stock_code": "1216",
+      "stock_name": "統一企業",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 77400.0
+    },
+    {
+      "stock_code": "2610",
+      "stock_name": "中華航空",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 21500.0
+    },
+    {
+      "stock_code": "2542",
+      "stock_name": "興富發建",
+      "shares": 1000,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 37800.0
+    },
+    {
+      "stock_code": "2890",
+      "stock_name": "永豐金融",
+      "shares": 311,
+      "weight_pct": 0.0,
+      "is_placeholder": true,
+      "market_value": 10776.0
+    }
+  ]
+}
