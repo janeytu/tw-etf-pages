@@ -1,0 +1,324 @@
+{
+  "etf_ticker": "00919",
+  "as_of_date": "2026-12-15",
+  "prev_as_of_date": "2026-12-14",
+  "compared_at": "2026-12-16T12:03:37+08:00",
+  "source": "capital",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 22,
+    "decrease": 8,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2887",
+      "stock_name": "台新新光金",
+      "prev_shares": 1385002000,
+      "curr_shares": 1406002000,
+      "shares_delta": 21000000,
+      "prev_weight_pct": 7.41,
+      "curr_weight_pct": 7.42,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2883",
+      "stock_name": "凱基金",
+      "prev_shares": 983650000,
+      "curr_shares": 995620000,
+      "shares_delta": 11970000,
+      "prev_weight_pct": 4.87,
+      "curr_weight_pct": 4.84,
+      "streak_days": 5
+    },
+    {
+      "stock_code": "2603",
+      "stock_name": "長榮",
+      "prev_shares": 123883000,
+      "curr_shares": 127833000,
+      "shares_delta": 3950000,
+      "prev_weight_pct": 5.53,
+      "curr_weight_pct": 5.7,
+      "streak_days": 4
+    },
+    {
+      "stock_code": "4938",
+      "stock_name": "和碩",
+      "prev_shares": 164460000,
+      "curr_shares": 167460000,
+      "shares_delta": 3000000,
+      "prev_weight_pct": 2.33,
+      "curr_weight_pct": 2.38,
+      "streak_days": 4
+    },
+    {
+      "stock_code": "2347",
+      "stock_name": "聯強",
+      "prev_shares": 78280000,
+      "curr_shares": 80880000,
+      "shares_delta": 2600000,
+      "prev_weight_pct": 0.99,
+      "curr_weight_pct": 1.05,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "1402",
+      "stock_name": "遠東新",
+      "prev_shares": 222510000,
+      "curr_shares": 225010000,
+      "shares_delta": 2500000,
+      "prev_weight_pct": 1.0,
+      "curr_weight_pct": 1.02,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2542",
+      "stock_name": "興富發",
+      "prev_shares": 88320000,
+      "curr_shares": 90820000,
+      "shares_delta": 2500000,
+      "prev_weight_pct": 0.62,
+      "curr_weight_pct": 0.64,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "5871",
+      "stock_name": "中租-KY",
+      "prev_shares": 93680000,
+      "curr_shares": 95180000,
+      "shares_delta": 1500000,
+      "prev_weight_pct": 1.56,
+      "curr_weight_pct": 1.61,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2606",
+      "stock_name": "裕民",
+      "prev_shares": 42903000,
+      "curr_shares": 44103000,
+      "shares_delta": 1200000,
+      "prev_weight_pct": 0.51,
+      "curr_weight_pct": 0.51,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2637",
+      "stock_name": "慧洋-KY",
+      "prev_shares": 36790000,
+      "curr_shares": 37390000,
+      "shares_delta": 600000,
+      "prev_weight_pct": 0.58,
+      "curr_weight_pct": 0.59,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2855",
+      "stock_name": "統一證",
+      "prev_shares": 118470000,
+      "curr_shares": 119070000,
+      "shares_delta": 600000,
+      "prev_weight_pct": 0.98,
+      "curr_weight_pct": 1.02,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2357",
+      "stock_name": "華碩",
+      "prev_shares": 43380000,
+      "curr_shares": 43780000,
+      "shares_delta": 400000,
+      "prev_weight_pct": 5.71,
+      "curr_weight_pct": 5.63,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2105",
+      "stock_name": "正新",
+      "prev_shares": 128560000,
+      "curr_shares": 128860000,
+      "shares_delta": 300000,
+      "prev_weight_pct": 0.67,
+      "curr_weight_pct": 0.67,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2597",
+      "stock_name": "潤弘",
+      "prev_shares": 16200000,
+      "curr_shares": 16500000,
+      "shares_delta": 300000,
+      "prev_weight_pct": 0.56,
+      "curr_weight_pct": 0.57,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "8112",
+      "stock_name": "至上",
+      "prev_shares": 40922899,
+      "curr_shares": 41122899,
+      "shares_delta": 200000,
+      "prev_weight_pct": 0.54,
+      "curr_weight_pct": 0.54,
+      "streak_days": 11
+    },
+    {
+      "stock_code": "1210",
+      "stock_name": "大成",
+      "prev_shares": 43900000,
+      "curr_shares": 44000000,
+      "shares_delta": 100000,
+      "prev_weight_pct": 0.41,
+      "curr_weight_pct": 0.42,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2458",
+      "stock_name": "義隆",
+      "prev_shares": 18450000,
+      "curr_shares": 18500000,
+      "shares_delta": 50000,
+      "prev_weight_pct": 0.34,
+      "curr_weight_pct": 0.35,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "9910",
+      "stock_name": "豐泰",
+      "prev_shares": 45600000,
+      "curr_shares": 45650000,
+      "shares_delta": 50000,
+      "prev_weight_pct": 0.44,
+      "curr_weight_pct": 0.44,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "9941",
+      "stock_name": "裕融",
+      "prev_shares": 33238800,
+      "curr_shares": 33288800,
+      "shares_delta": 50000,
+      "prev_weight_pct": 0.4,
+      "curr_weight_pct": 0.41,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6121",
+      "stock_name": "新普",
+      "prev_shares": 9074000,
+      "curr_shares": 9114000,
+      "shares_delta": 40000,
+      "prev_weight_pct": 0.45,
+      "curr_weight_pct": 0.45,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6670",
+      "stock_name": "復盛應用",
+      "prev_shares": 8840000,
+      "curr_shares": 8860000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 0.44,
+      "curr_weight_pct": 0.45,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "8454",
+      "stock_name": "富邦媒",
+      "prev_shares": 12728000,
+      "curr_shares": 12748000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 0.45,
+      "curr_weight_pct": 0.45,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2618",
+      "stock_name": "長榮航",
+      "prev_shares": 227954000,
+      "curr_shares": 202954000,
+      "shares_delta": -25000000,
+      "prev_weight_pct": 1.81,
+      "curr_weight_pct": 1.59,
+      "streak_days": 4
+    },
+    {
+      "stock_code": "2891",
+      "stock_name": "中信金",
+      "prev_shares": 954537000,
+      "curr_shares": 941537000,
+      "shares_delta": -13000000,
+      "prev_weight_pct": 9.69,
+      "curr_weight_pct": 9.4,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "4763",
+      "stock_name": "材料*-KY",
+      "prev_shares": 34300000,
+      "curr_shares": 30800000,
+      "shares_delta": -3500000,
+      "prev_weight_pct": 0.18,
+      "curr_weight_pct": 0.16,
+      "streak_days": 4
+    },
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱",
+      "prev_shares": 19810000,
+      "curr_shares": 17610000,
+      "shares_delta": -2200000,
+      "prev_weight_pct": 2.31,
+      "curr_weight_pct": 2.0,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "4915",
+      "stock_name": "致伸",
+      "prev_shares": 26296000,
+      "curr_shares": 24696000,
+      "shares_delta": -1600000,
+      "prev_weight_pct": 0.19,
+      "curr_weight_pct": 0.18,
+      "streak_days": 4
+    },
+    {
+      "stock_code": "3293",
+      "stock_name": "鈊象",
+      "prev_shares": 10350000,
+      "curr_shares": 9200000,
+      "shares_delta": -1150000,
+      "prev_weight_pct": 1.46,
+      "curr_weight_pct": 1.31,
+      "streak_days": 4
+    },
+    {
+      "stock_code": "6890",
+      "stock_name": "來億-KY",
+      "prev_shares": 12451000,
+      "curr_shares": 11351000,
+      "shares_delta": -1100000,
+      "prev_weight_pct": 0.27,
+      "curr_weight_pct": 0.22,
+      "streak_days": 4
+    },
+    {
+      "stock_code": "2211",
+      "stock_name": "長榮鋼",
+      "prev_shares": 18690000,
+      "curr_shares": 17690000,
+      "shares_delta": -1000000,
+      "prev_weight_pct": 0.24,
+      "curr_weight_pct": 0.22,
+      "streak_days": 4
+    }
+  ],
+  "full_exit": []
+}

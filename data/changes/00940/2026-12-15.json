@@ -1,0 +1,164 @@
+{
+  "etf_ticker": "00940",
+  "as_of_date": "2026-12-15",
+  "prev_as_of_date": "2026-12-14",
+  "compared_at": "2026-12-16T12:03:45+08:00",
+  "source": "yuanta",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 7,
+    "decrease": 7,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2027",
+      "stock_name": "大成鋼",
+      "prev_shares": 34946000,
+      "curr_shares": 36045000,
+      "shares_delta": 1099000,
+      "prev_weight_pct": 2.9,
+      "curr_weight_pct": 3.0,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "1476",
+      "stock_name": "儒鴻",
+      "prev_shares": 4668000,
+      "curr_shares": 4697000,
+      "shares_delta": 29000,
+      "prev_weight_pct": 3.42,
+      "curr_weight_pct": 3.36,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "1513",
+      "stock_name": "中興電",
+      "prev_shares": 11412000,
+      "curr_shares": 11439000,
+      "shares_delta": 27000,
+      "prev_weight_pct": 2.85,
+      "curr_weight_pct": 2.86,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2451",
+      "stock_name": "創見",
+      "prev_shares": 6903000,
+      "curr_shares": 6926000,
+      "shares_delta": 23000,
+      "prev_weight_pct": 2.81,
+      "curr_weight_pct": 2.88,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "6139",
+      "stock_name": "亞翔",
+      "prev_shares": 2779000,
+      "curr_shares": 2790000,
+      "shares_delta": 11000,
+      "prev_weight_pct": 2.69,
+      "curr_weight_pct": 2.71,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3023",
+      "stock_name": "信邦",
+      "prev_shares": 5208000,
+      "curr_shares": 5218000,
+      "shares_delta": 10000,
+      "prev_weight_pct": 2.82,
+      "curr_weight_pct": 2.75,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "5536",
+      "stock_name": "聖暉*",
+      "prev_shares": 1470000,
+      "curr_shares": 1475000,
+      "shares_delta": 5000,
+      "prev_weight_pct": 1.71,
+      "curr_weight_pct": 1.78,
+      "streak_days": 2
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2891",
+      "stock_name": "中信金",
+      "prev_shares": 14508000,
+      "curr_shares": 14192000,
+      "shares_delta": -316000,
+      "prev_weight_pct": 1.55,
+      "curr_weight_pct": 1.49,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2393",
+      "stock_name": "億光",
+      "prev_shares": 9601000,
+      "curr_shares": 9512000,
+      "shares_delta": -89000,
+      "prev_weight_pct": 1.08,
+      "curr_weight_pct": 1.05,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2881",
+      "stock_name": "富邦金",
+      "prev_shares": 6571900,
+      "curr_shares": 6509900,
+      "shares_delta": -62000,
+      "prev_weight_pct": 1.47,
+      "curr_weight_pct": 1.45,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "4904",
+      "stock_name": "遠傳",
+      "prev_shares": 9983000,
+      "curr_shares": 9924000,
+      "shares_delta": -59000,
+      "prev_weight_pct": 1.99,
+      "curr_weight_pct": 2.03,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱",
+      "prev_shares": 1197000,
+      "curr_shares": 1147000,
+      "shares_delta": -50000,
+      "prev_weight_pct": 1.46,
+      "curr_weight_pct": 1.37,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "2385",
+      "stock_name": "群光",
+      "prev_shares": 12252000,
+      "curr_shares": 12217000,
+      "shares_delta": -35000,
+      "prev_weight_pct": 2.17,
+      "curr_weight_pct": 2.16,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3034",
+      "stock_name": "聯詠",
+      "prev_shares": 2817000,
+      "curr_shares": 2790000,
+      "shares_delta": -27000,
+      "prev_weight_pct": 2.3,
+      "curr_weight_pct": 2.26,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

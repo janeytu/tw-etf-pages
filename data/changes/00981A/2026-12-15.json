@@ -1,0 +1,53 @@
+{
+  "etf_ticker": "00981A",
+  "as_of_date": "2026-12-15",
+  "prev_as_of_date": "2026-12-14",
+  "compared_at": "2026-12-16T12:03:07+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 0,
+    "decrease": 3,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [],
+  "decrease": [
+    {
+      "stock_code": "3231",
+      "stock_name": "緯創",
+      "prev_shares": 14258000,
+      "curr_shares": 8461000,
+      "shares_delta": -5797000,
+      "prev_weight_pct": 0.86,
+      "curr_weight_pct": 0.51,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "4979",
+      "stock_name": "華星光",
+      "prev_shares": 957000,
+      "curr_shares": 444000,
+      "shares_delta": -513000,
+      "prev_weight_pct": 0.11,
+      "curr_weight_pct": 0.05,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2454",
+      "stock_name": "聯發科",
+      "prev_shares": 5227000,
+      "curr_shares": 4793000,
+      "shares_delta": -434000,
+      "prev_weight_pct": 7.43,
+      "curr_weight_pct": 6.86,
+      "streak_days": 3
+    }
+  ],
+  "full_exit": []
+}

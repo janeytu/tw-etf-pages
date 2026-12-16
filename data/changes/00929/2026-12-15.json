@@ -1,0 +1,133 @@
+{
+  "etf_ticker": "00929",
+  "as_of_date": "2026-12-15",
+  "prev_as_of_date": "2026-12-14",
+  "compared_at": "2026-12-16T12:03:38+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 11,
+    "decrease": 0,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2347",
+      "stock_name": "聯強國際",
+      "prev_shares": 60692000,
+      "curr_shares": 61944000,
+      "shares_delta": 1252000,
+      "prev_weight_pct": 3.04,
+      "curr_weight_pct": 3.18,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3045",
+      "stock_name": "台灣大哥",
+      "prev_shares": 45027000,
+      "curr_shares": 46191000,
+      "shares_delta": 1164000,
+      "prev_weight_pct": 4.118,
+      "curr_weight_pct": 4.315,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2412",
+      "stock_name": "中華電信",
+      "prev_shares": 33099000,
+      "curr_shares": 33966000,
+      "shares_delta": 867000,
+      "prev_weight_pct": 3.935,
+      "curr_weight_pct": 4.178,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "4904",
+      "stock_name": "遠傳電信",
+      "prev_shares": 44503000,
+      "curr_shares": 45031000,
+      "shares_delta": 528000,
+      "prev_weight_pct": 3.35,
+      "curr_weight_pct": 3.452,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2382",
+      "stock_name": "廣達電腦",
+      "prev_shares": 15141000,
+      "curr_shares": 15505000,
+      "shares_delta": 364000,
+      "prev_weight_pct": 2.823,
+      "curr_weight_pct": 2.858,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2474",
+      "stock_name": "可成科技",
+      "prev_shares": 27295000,
+      "curr_shares": 27639000,
+      "shares_delta": 344000,
+      "prev_weight_pct": 3.85,
+      "curr_weight_pct": 3.991,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3034",
+      "stock_name": "聯詠科技",
+      "prev_shares": 12953000,
+      "curr_shares": 13118000,
+      "shares_delta": 165000,
+      "prev_weight_pct": 3.996,
+      "curr_weight_pct": 3.994,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3044",
+      "stock_name": "健鼎科技",
+      "prev_shares": 6533000,
+      "curr_shares": 6663000,
+      "shares_delta": 130000,
+      "prev_weight_pct": 2.231,
+      "curr_weight_pct": 2.254,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "5434",
+      "stock_name": "崇越科技",
+      "prev_shares": 8397000,
+      "curr_shares": 8521000,
+      "shares_delta": 124000,
+      "prev_weight_pct": 2.339,
+      "curr_weight_pct": 2.394,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱半導",
+      "prev_shares": 7670000,
+      "curr_shares": 7761000,
+      "shares_delta": 91000,
+      "prev_weight_pct": 3.545,
+      "curr_weight_pct": 3.481,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6409",
+      "stock_name": "旭隼科技",
+      "prev_shares": 4707000,
+      "curr_shares": 4749000,
+      "shares_delta": 42000,
+      "prev_weight_pct": 2.381,
+      "curr_weight_pct": 2.32,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": []
+}
