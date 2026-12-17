@@ -1,0 +1,369 @@
+{
+  "etf_ticker": "0056",
+  "as_of_date": "2026-12-17",
+  "source": "yuanta",
+  "fetched_at": "2026-12-17T23:35:11+08:00",
+  "raw_file": "0056_2026-12-17_yuanta.json",
+  "raw_file_hash": "ed18d918f814adccad9a10764a7def248aec0bcea3cfa10c6d2a0bf2e0d60368",
+  "holdings_count": 50,
+  "placeholder_count": 0,
+  "meta": {
+    "source_url": "https://www.yuantaetfs.com/product/detail/0056/ratio",
+    "fundid": "1084",
+    "fundname": "元大台灣高股息基金",
+    "upddate": "2026-12-17 16:09:36",
+    "futures_count": 1
+  },
+  "holdings": [
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "shares": 284327807,
+      "weight_pct": 8.51,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2890",
+      "stock_name": "永豐金",
+      "shares": 835641266,
+      "weight_pct": 4.15,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2880",
+      "stock_name": "華南金",
+      "shares": 771502820,
+      "weight_pct": 4.1,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2357",
+      "stock_name": "華碩",
+      "shares": 38260160,
+      "weight_pct": 4.03,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2603",
+      "stock_name": "長榮",
+      "shares": 108478832,
+      "weight_pct": 3.79,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2886",
+      "stock_name": "兆豐金",
+      "shares": 589685733,
+      "weight_pct": 3.78,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2891",
+      "stock_name": "中信金",
+      "shares": 483341070,
+      "weight_pct": 3.66,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2382",
+      "stock_name": "廣達",
+      "shares": 93611553,
+      "weight_pct": 3.52,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3231",
+      "stock_name": "緯創",
+      "shares": 172739909,
+      "weight_pct": 3.45,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2408",
+      "stock_name": "南亞科",
+      "shares": 73716276,
+      "weight_pct": 3.25,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2344",
+      "stock_name": "華邦電",
+      "shares": 187200896,
+      "weight_pct": 2.92,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "1216",
+      "stock_name": "統一",
+      "shares": 258579471,
+      "weight_pct": 2.74,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3045",
+      "stock_name": "台灣大",
+      "shares": 153438431,
+      "weight_pct": 2.71,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2884",
+      "stock_name": "玉山金",
+      "shares": 496092481,
+      "weight_pct": 2.61,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "4904",
+      "stock_name": "遠傳",
+      "shares": 179566551,
+      "weight_pct": 2.57,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2883",
+      "stock_name": "凱基金",
+      "shares": 677963425,
+      "weight_pct": 2.56,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2885",
+      "stock_name": "元大金",
+      "shares": 319522383,
+      "weight_pct": 2.54,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱",
+      "shares": 26382526,
+      "weight_pct": 2.49,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2887",
+      "stock_name": "台新新光金",
+      "shares": 561238833,
+      "weight_pct": 2.33,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2301",
+      "stock_name": "光寶科",
+      "shares": 77245189,
+      "weight_pct": 2.29,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2317",
+      "stock_name": "鴻海",
+      "shares": 73443145,
+      "weight_pct": 2.2,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3044",
+      "stock_name": "健鼎",
+      "shares": 26506973,
+      "weight_pct": 1.97,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3034",
+      "stock_name": "聯詠",
+      "shares": 30684535,
+      "weight_pct": 1.85,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2618",
+      "stock_name": "長榮航",
+      "shares": 270852739,
+      "weight_pct": 1.71,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3036",
+      "stock_name": "文曄",
+      "shares": 65021509,
+      "weight_pct": 1.68,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "5876",
+      "stock_name": "上海商銀",
+      "shares": 237676861,
+      "weight_pct": 1.64,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "4938",
+      "stock_name": "和碩",
+      "shares": 134191052,
+      "weight_pct": 1.52,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2303",
+      "stock_name": "聯電",
+      "shares": 116341490,
+      "weight_pct": 1.39,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3711",
+      "stock_name": "日月光投控",
+      "shares": 17460453,
+      "weight_pct": 1.29,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2454",
+      "stock_name": "聯發科",
+      "shares": 2453867,
+      "weight_pct": 1.23,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2376",
+      "stock_name": "技嘉",
+      "shares": 33862805,
+      "weight_pct": 1.12,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "6239",
+      "stock_name": "力成",
+      "shares": 37377580,
+      "weight_pct": 1.0,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2356",
+      "stock_name": "英業達",
+      "shares": 171296622,
+      "weight_pct": 0.96,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3702",
+      "stock_name": "大聯大",
+      "shares": 81437468,
+      "weight_pct": 0.96,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2347",
+      "stock_name": "聯強",
+      "shares": 86560723,
+      "weight_pct": 0.9,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "6285",
+      "stock_name": "啟碁",
+      "shares": 24316653,
+      "weight_pct": 0.86,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2449",
+      "stock_name": "京元電子",
+      "shares": 35274311,
+      "weight_pct": 0.84,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2027",
+      "stock_name": "大成鋼",
+      "shares": 117973379,
+      "weight_pct": 0.77,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2474",
+      "stock_name": "可成",
+      "shares": 27588041,
+      "weight_pct": 0.77,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2324",
+      "stock_name": "仁寶",
+      "shares": 218526995,
+      "weight_pct": 0.75,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2377",
+      "stock_name": "微星",
+      "shares": 42413975,
+      "weight_pct": 0.74,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "1102",
+      "stock_name": "亞泥",
+      "shares": 162780357,
+      "weight_pct": 0.72,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2105",
+      "stock_name": "正新",
+      "shares": 157608933,
+      "weight_pct": 0.62,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2353",
+      "stock_name": "宏碁",
+      "shares": 150772963,
+      "weight_pct": 0.59,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3005",
+      "stock_name": "神基",
+      "shares": 31934349,
+      "weight_pct": 0.49,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3023",
+      "stock_name": "信邦",
+      "shares": 12069976,
+      "weight_pct": 0.48,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "1513",
+      "stock_name": "中興電",
+      "shares": 24718672,
+      "weight_pct": 0.47,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2385",
+      "stock_name": "群光",
+      "shares": 35721829,
+      "weight_pct": 0.47,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "9904",
+      "stock_name": "寶成",
+      "shares": 118422543,
+      "weight_pct": 0.39,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2645",
+      "stock_name": "長榮航太",
+      "shares": 14548484,
+      "weight_pct": 0.32,
+      "is_placeholder": false
+    }
+  ]
+}

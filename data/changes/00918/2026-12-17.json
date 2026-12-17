@@ -1,0 +1,173 @@
+{
+  "etf_ticker": "00918",
+  "as_of_date": "2026-12-17",
+  "prev_as_of_date": "2026-12-16",
+  "compared_at": "2026-12-17T23:35:19+08:00",
+  "source": "uobam",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 15,
+    "decrease": 0,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2618",
+      "stock_name": "長榮航",
+      "prev_shares": 204416000,
+      "curr_shares": 208370000,
+      "shares_delta": 3954000,
+      "prev_weight_pct": 6.08,
+      "curr_weight_pct": 6.19,
+      "streak_days": 12
+    },
+    {
+      "stock_code": "2886",
+      "stock_name": "兆豐金",
+      "prev_shares": 177293000,
+      "curr_shares": 180834000,
+      "shares_delta": 3541000,
+      "prev_weight_pct": 5.58,
+      "curr_weight_pct": 5.44,
+      "streak_days": 8
+    },
+    {
+      "stock_code": "2887",
+      "stock_name": "台新新光金",
+      "prev_shares": 323944380,
+      "curr_shares": 326513380,
+      "shares_delta": 2569000,
+      "prev_weight_pct": 6.38,
+      "curr_weight_pct": 6.36,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2884",
+      "stock_name": "玉山金",
+      "prev_shares": 232227000,
+      "curr_shares": 234472000,
+      "shares_delta": 2245000,
+      "prev_weight_pct": 5.82,
+      "curr_weight_pct": 5.8,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2892",
+      "stock_name": "第一金",
+      "prev_shares": 192787000,
+      "curr_shares": 194208000,
+      "shares_delta": 1421000,
+      "prev_weight_pct": 4.46,
+      "curr_weight_pct": 4.33,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2890",
+      "stock_name": "永豐金",
+      "prev_shares": 185805848,
+      "curr_shares": 187064848,
+      "shares_delta": 1259000,
+      "prev_weight_pct": 4.32,
+      "curr_weight_pct": 4.36,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2891",
+      "stock_name": "中信金",
+      "prev_shares": 145424000,
+      "curr_shares": 146549000,
+      "shares_delta": 1125000,
+      "prev_weight_pct": 5.32,
+      "curr_weight_pct": 5.21,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2377",
+      "stock_name": "微星",
+      "prev_shares": 18572000,
+      "curr_shares": 19204000,
+      "shares_delta": 632000,
+      "prev_weight_pct": 1.49,
+      "curr_weight_pct": 1.56,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2382",
+      "stock_name": "廣達",
+      "prev_shares": 24666000,
+      "curr_shares": 25224000,
+      "shares_delta": 558000,
+      "prev_weight_pct": 4.37,
+      "curr_weight_pct": 4.45,
+      "streak_days": 5
+    },
+    {
+      "stock_code": "1476",
+      "stock_name": "儒鴻",
+      "prev_shares": 4855000,
+      "curr_shares": 5176000,
+      "shares_delta": 321000,
+      "prev_weight_pct": 1.26,
+      "curr_weight_pct": 1.34,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3293",
+      "stock_name": "鈊象",
+      "prev_shares": 5570000,
+      "curr_shares": 5870000,
+      "shares_delta": 300000,
+      "prev_weight_pct": 2.98,
+      "curr_weight_pct": 3.13,
+      "streak_days": 12
+    },
+    {
+      "stock_code": "2474",
+      "stock_name": "可成",
+      "prev_shares": 14057000,
+      "curr_shares": 14254000,
+      "shares_delta": 197000,
+      "prev_weight_pct": 1.96,
+      "curr_weight_pct": 1.86,
+      "streak_days": 5
+    },
+    {
+      "stock_code": "2603",
+      "stock_name": "長榮",
+      "prev_shares": 45294000,
+      "curr_shares": 45486000,
+      "shares_delta": 192000,
+      "prev_weight_pct": 7.4,
+      "curr_weight_pct": 7.47,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3231",
+      "stock_name": "緯創",
+      "prev_shares": 44817000,
+      "curr_shares": 44942000,
+      "shares_delta": 125000,
+      "prev_weight_pct": 4.3,
+      "curr_weight_pct": 4.22,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2357",
+      "stock_name": "華碩",
+      "prev_shares": 13513000,
+      "curr_shares": 13576000,
+      "shares_delta": 63000,
+      "prev_weight_pct": 6.68,
+      "curr_weight_pct": 6.71,
+      "streak_days": 5
+    }
+  ],
+  "decrease": [],
+  "full_exit": []
+}

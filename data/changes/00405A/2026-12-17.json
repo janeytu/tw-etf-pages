@@ -1,0 +1,85 @@
+{
+  "etf_ticker": "00405A",
+  "as_of_date": "2026-12-17",
+  "prev_as_of_date": "2026-12-16",
+  "compared_at": "2026-12-17T23:34:55+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 2,
+    "decrease": 3,
+    "full_exit": 1
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2395",
+      "stock_name": "研華",
+      "prev_shares": 5000,
+      "curr_shares": 135000,
+      "shares_delta": 130000,
+      "prev_weight_pct": 0.0198,
+      "curr_weight_pct": 0.5235,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6446",
+      "stock_name": "藥華醫藥",
+      "prev_shares": 112000,
+      "curr_shares": 172000,
+      "shares_delta": 60000,
+      "prev_weight_pct": 0.7884,
+      "curr_weight_pct": 1.1903,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2368",
+      "stock_name": "金像電",
+      "prev_shares": 677000,
+      "curr_shares": 477000,
+      "shares_delta": -200000,
+      "prev_weight_pct": 2.551,
+      "curr_weight_pct": 1.8811,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3665",
+      "stock_name": "貿聯-KY",
+      "prev_shares": 665000,
+      "curr_shares": 500000,
+      "shares_delta": -165000,
+      "prev_weight_pct": 4.8351,
+      "curr_weight_pct": 3.6526,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6223",
+      "stock_name": "旺矽科技",
+      "prev_shares": 283000,
+      "curr_shares": 183000,
+      "shares_delta": -100000,
+      "prev_weight_pct": 6.2219,
+      "curr_weight_pct": 4.1815,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "3264",
+      "stock_name": "欣銓科技",
+      "prev_shares": 34000,
+      "curr_shares": 0,
+      "shares_delta": -34000,
+      "prev_weight_pct": 0.0299,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

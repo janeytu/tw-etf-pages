@@ -1,0 +1,85 @@
+{
+  "etf_ticker": "00995A",
+  "as_of_date": "2026-12-18",
+  "prev_as_of_date": "2026-12-17",
+  "compared_at": "2026-12-17T23:35:03+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 4,
+    "decrease": 1,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "1519",
+      "stock_name": "華城電機",
+      "prev_shares": 0,
+      "curr_shares": 49000,
+      "shares_delta": 49000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.81,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "6147",
+      "stock_name": "頎邦",
+      "prev_shares": 35000,
+      "curr_shares": 134000,
+      "shares_delta": 99000,
+      "prev_weight_pct": 0.13,
+      "curr_weight_pct": 0.51,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6271",
+      "stock_name": "同欣電",
+      "prev_shares": 293000,
+      "curr_shares": 328000,
+      "shares_delta": 35000,
+      "prev_weight_pct": 1.68,
+      "curr_weight_pct": 1.91,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3711",
+      "stock_name": "日月光投資控股",
+      "prev_shares": 231000,
+      "curr_shares": 252000,
+      "shares_delta": 21000,
+      "prev_weight_pct": 3.38,
+      "curr_weight_pct": 3.8,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2368",
+      "stock_name": "金像電",
+      "prev_shares": 72000,
+      "curr_shares": 76000,
+      "shares_delta": 4000,
+      "prev_weight_pct": 1.4,
+      "curr_weight_pct": 1.54,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3231",
+      "stock_name": "緯創資通",
+      "prev_shares": 56000,
+      "curr_shares": 2000,
+      "shares_delta": -54000,
+      "prev_weight_pct": 0.24,
+      "curr_weight_pct": 0.01,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

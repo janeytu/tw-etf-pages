@@ -1,0 +1,53 @@
+{
+  "etf_ticker": "00982A",
+  "as_of_date": "2026-12-17",
+  "prev_as_of_date": "2026-12-16",
+  "compared_at": "2026-12-17T23:34:58+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 3,
+    "decrease": 0,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2451",
+      "stock_name": "創見",
+      "prev_shares": 1007000,
+      "curr_shares": 1385000,
+      "shares_delta": 378000,
+      "prev_weight_pct": 0.6526,
+      "curr_weight_pct": 0.9298,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2376",
+      "stock_name": "技嘉",
+      "prev_shares": 1794000,
+      "curr_shares": 1914000,
+      "shares_delta": 120000,
+      "prev_weight_pct": 1.0709,
+      "curr_weight_pct": 1.161,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2467",
+      "stock_name": "志聖",
+      "prev_shares": 1836000,
+      "curr_shares": 1842000,
+      "shares_delta": 6000,
+      "prev_weight_pct": 1.2468,
+      "curr_weight_pct": 1.295,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": []
+}

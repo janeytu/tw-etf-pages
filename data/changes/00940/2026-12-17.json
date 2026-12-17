@@ -1,0 +1,94 @@
+{
+  "etf_ticker": "00940",
+  "as_of_date": "2026-12-17",
+  "prev_as_of_date": "2026-12-16",
+  "compared_at": "2026-12-17T23:35:29+08:00",
+  "source": "yuanta",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 1,
+    "decrease": 6,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2887",
+      "stock_name": "台新新光金",
+      "prev_shares": 23142520,
+      "curr_shares": 24131520,
+      "shares_delta": 989000,
+      "prev_weight_pct": 1.27,
+      "curr_weight_pct": 1.31,
+      "streak_days": 2
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2393",
+      "stock_name": "億光",
+      "prev_shares": 9512000,
+      "curr_shares": 9365000,
+      "shares_delta": -147000,
+      "prev_weight_pct": 1.03,
+      "curr_weight_pct": 1.01,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2615",
+      "stock_name": "萬海",
+      "prev_shares": 5386000,
+      "curr_shares": 5257000,
+      "shares_delta": -129000,
+      "prev_weight_pct": 0.93,
+      "curr_weight_pct": 0.95,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2385",
+      "stock_name": "群光",
+      "prev_shares": 12217000,
+      "curr_shares": 12125000,
+      "shares_delta": -92000,
+      "prev_weight_pct": 2.14,
+      "curr_weight_pct": 2.07,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "1319",
+      "stock_name": "東陽",
+      "prev_shares": 8342000,
+      "curr_shares": 8301000,
+      "shares_delta": -41000,
+      "prev_weight_pct": 1.1,
+      "curr_weight_pct": 1.09,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3034",
+      "stock_name": "聯詠",
+      "prev_shares": 2756000,
+      "curr_shares": 2720000,
+      "shares_delta": -36000,
+      "prev_weight_pct": 2.21,
+      "curr_weight_pct": 2.14,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "6278",
+      "stock_name": "台表科",
+      "prev_shares": 2947000,
+      "curr_shares": 2926000,
+      "shares_delta": -21000,
+      "prev_weight_pct": 0.89,
+      "curr_weight_pct": 0.93,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

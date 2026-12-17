@@ -1,0 +1,114 @@
+{
+  "etf_ticker": "00406A",
+  "as_of_date": "2026-12-18",
+  "prev_as_of_date": "2026-12-17",
+  "compared_at": "2026-12-17T23:34:55+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 8,
+    "decrease": 1,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2330",
+      "stock_name": "台積電",
+      "prev_shares": 8232000,
+      "curr_shares": 8702000,
+      "shares_delta": 470000,
+      "prev_weight_pct": 9.01,
+      "curr_weight_pct": 9.34,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prev_shares": 4103000,
+      "curr_shares": 4403000,
+      "shares_delta": 300000,
+      "prev_weight_pct": 2.15,
+      "curr_weight_pct": 2.34,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3017",
+      "stock_name": "奇鋐科技",
+      "prev_shares": 4479000,
+      "curr_shares": 4679000,
+      "shares_delta": 200000,
+      "prev_weight_pct": 5.71,
+      "curr_weight_pct": 6.2,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "6510",
+      "stock_name": "精測",
+      "prev_shares": 311000,
+      "curr_shares": 461000,
+      "shares_delta": 150000,
+      "prev_weight_pct": 0.35,
+      "curr_weight_pct": 0.52,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "prev_shares": 1503000,
+      "curr_shares": 1633000,
+      "shares_delta": 130000,
+      "prev_weight_pct": 1.05,
+      "curr_weight_pct": 1.16,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3443",
+      "stock_name": "創意",
+      "prev_shares": 991000,
+      "curr_shares": 1081000,
+      "shares_delta": 90000,
+      "prev_weight_pct": 3.53,
+      "curr_weight_pct": 3.83,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2454",
+      "stock_name": "聯發科技",
+      "prev_shares": 3368000,
+      "curr_shares": 3439000,
+      "shares_delta": 71000,
+      "prev_weight_pct": 6.38,
+      "curr_weight_pct": 6.38,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3167",
+      "stock_name": "大量",
+      "prev_shares": 1430000,
+      "curr_shares": 1451000,
+      "shares_delta": 21000,
+      "prev_weight_pct": 0.4,
+      "curr_weight_pct": 0.43,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "6715",
+      "stock_name": "嘉  基",
+      "prev_shares": 2894000,
+      "curr_shares": 2714000,
+      "shares_delta": -180000,
+      "prev_weight_pct": 0.34,
+      "curr_weight_pct": 0.3,
+      "streak_days": 4
+    }
+  ],
+  "full_exit": []
+}
