@@ -1,0 +1,64 @@
+{
+  "etf_ticker": "00995A",
+  "as_of_date": "2026-12-21",
+  "prev_as_of_date": "2026-12-18",
+  "compared_at": "2026-12-18T23:34:10+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 3,
+    "decrease": 0,
+    "full_exit": 1
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "6285",
+      "stock_name": "啟碁科技",
+      "prev_shares": 149000,
+      "curr_shares": 209000,
+      "shares_delta": 60000,
+      "prev_weight_pct": 1.07,
+      "curr_weight_pct": 1.51,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "1519",
+      "stock_name": "華城電機",
+      "prev_shares": 49000,
+      "curr_shares": 67000,
+      "shares_delta": 18000,
+      "prev_weight_pct": 0.81,
+      "curr_weight_pct": 1.19,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3105",
+      "stock_name": "穩懋",
+      "prev_shares": 90000,
+      "curr_shares": 103000,
+      "shares_delta": 13000,
+      "prev_weight_pct": 1.49,
+      "curr_weight_pct": 1.73,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": [
+    {
+      "stock_code": "8150",
+      "stock_name": "南茂科技",
+      "prev_shares": 494000,
+      "curr_shares": 0,
+      "shares_delta": -494000,
+      "prev_weight_pct": 0.91,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

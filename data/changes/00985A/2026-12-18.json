@@ -1,0 +1,124 @@
+{
+  "etf_ticker": "00985A",
+  "as_of_date": "2026-12-18",
+  "prev_as_of_date": "2026-12-17",
+  "compared_at": "2026-12-18T23:34:04+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 2,
+    "decrease": 8,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "1402",
+      "stock_name": "遠東新",
+      "prev_shares": 4259000,
+      "curr_shares": 14141000,
+      "shares_delta": 9882000,
+      "prev_weight_pct": 0.43,
+      "curr_weight_pct": 1.49,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3036",
+      "stock_name": "文曄",
+      "prev_shares": 6011000,
+      "curr_shares": 7876000,
+      "shares_delta": 1865000,
+      "prev_weight_pct": 4.46,
+      "curr_weight_pct": 6.16,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2327",
+      "stock_name": "國巨*",
+      "prev_shares": 1666000,
+      "curr_shares": 1334000,
+      "shares_delta": -332000,
+      "prev_weight_pct": 2.33,
+      "curr_weight_pct": 1.86,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6488",
+      "stock_name": "環球晶",
+      "prev_shares": 1012000,
+      "curr_shares": 689000,
+      "shares_delta": -323000,
+      "prev_weight_pct": 2.15,
+      "curr_weight_pct": 1.47,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6442",
+      "stock_name": "光紅建聖",
+      "prev_shares": 692000,
+      "curr_shares": 375000,
+      "shares_delta": -317000,
+      "prev_weight_pct": 2.63,
+      "curr_weight_pct": 1.42,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6526",
+      "stock_name": "達發",
+      "prev_shares": 717000,
+      "curr_shares": 415000,
+      "shares_delta": -302000,
+      "prev_weight_pct": 2.19,
+      "curr_weight_pct": 1.28,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "8996",
+      "stock_name": "高力熱處理工業",
+      "prev_shares": 451000,
+      "curr_shares": 264000,
+      "shares_delta": -187000,
+      "prev_weight_pct": 2.24,
+      "curr_weight_pct": 1.45,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "7750",
+      "stock_name": "新  代",
+      "prev_shares": 226000,
+      "curr_shares": 80000,
+      "shares_delta": -146000,
+      "prev_weight_pct": 1.37,
+      "curr_weight_pct": 0.53,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦科技",
+      "prev_shares": 392000,
+      "curr_shares": 253000,
+      "shares_delta": -139000,
+      "prev_weight_pct": 2.86,
+      "curr_weight_pct": 1.88,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6669",
+      "stock_name": "緯穎科技服務",
+      "prev_shares": 490036,
+      "curr_shares": 411036,
+      "shares_delta": -79000,
+      "prev_weight_pct": 3.06,
+      "curr_weight_pct": 2.65,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

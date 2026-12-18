@@ -1,0 +1,163 @@
+{
+  "etf_ticker": "00987A",
+  "as_of_date": "2026-12-18",
+  "source": "zdsetf",
+  "fetched_at": "2026-12-18T23:34:08+08:00",
+  "raw_file": "00987A_2026-12-18_zdsetf.json",
+  "raw_file_hash": "60c634e77db2e73a7fd4b7121cc814eb1a653dd7bc030854eb510fda664a3db6",
+  "holdings_count": 21,
+  "placeholder_count": 0,
+  "meta": {
+    "source_url": "https://www.tsit.com.tw/ETF/Home/Pcf/00987A",
+    "fetched_at_upstream": "2026-12-18T12:19:26"
+  },
+  "holdings": [
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電",
+      "shares": 38000,
+      "weight_pct": 8.4899,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3017",
+      "stock_name": "奇鋐科技",
+      "shares": 52000,
+      "weight_pct": 7.699,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3443",
+      "stock_name": "創意",
+      "shares": 17000,
+      "weight_pct": 6.7924,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2330",
+      "stock_name": "台積電",
+      "shares": 54000,
+      "weight_pct": 6.7823,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2454",
+      "stock_name": "聯發科技",
+      "shares": 27000,
+      "weight_pct": 5.7929,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3653",
+      "stock_name": "健策",
+      "shares": 18000,
+      "weight_pct": 5.7716,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3491",
+      "stock_name": "昇達科",
+      "shares": 52000,
+      "weight_pct": 5.0405,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "9933",
+      "stock_name": "中鼎",
+      "shares": 1488000,
+      "weight_pct": 5.0043,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "6223",
+      "stock_name": "旺矽科技",
+      "shares": 21000,
+      "weight_pct": 4.6483,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3264",
+      "stock_name": "欣銓科技",
+      "shares": 530000,
+      "weight_pct": 4.6205,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3037",
+      "stock_name": "欣興",
+      "shares": 116000,
+      "weight_pct": 4.34,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "shares": 317000,
+      "weight_pct": 3.6911,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3008",
+      "stock_name": "大立光",
+      "shares": 15000,
+      "weight_pct": 3.5729,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "8996",
+      "stock_name": "高力熱處理工業",
+      "shares": 43000,
+      "weight_pct": 3.4565,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "1815",
+      "stock_name": "富喬工業",
+      "shares": 580000,
+      "weight_pct": 3.4281,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "8358",
+      "stock_name": "金居",
+      "shares": 200000,
+      "weight_pct": 3.0794,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "shares": 36000,
+      "weight_pct": 2.9363,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2059",
+      "stock_name": "川湖科技",
+      "shares": 8000,
+      "weight_pct": 2.7708,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3081",
+      "stock_name": "聯亞",
+      "shares": 29800,
+      "weight_pct": 2.6332,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "3105",
+      "stock_name": "穩懋",
+      "shares": 60000,
+      "weight_pct": 2.0781,
+      "is_placeholder": false
+    },
+    {
+      "stock_code": "2455",
+      "stock_name": "全新",
+      "shares": 115000,
+      "weight_pct": 1.961,
+      "is_placeholder": false
+    }
+  ]
+}
