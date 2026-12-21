@@ -1,7 +1,8 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-18T23:34:45+08:00",
+  "generated_at": "2026-12-22T02:34:45+08:00",
   "errors": [
+    "00981A: /home/runner/work/tw-etf-pages/tw-etf-pages/data/raw/00981A/00981A_2026-12-22_uni.xlsx: no stock holdings found",
     "00881: Cathay weights HTTP 403: https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?fundCode=CR",
     "00878: Cathay weights HTTP 403: https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?fundCode=CN"
   ]
