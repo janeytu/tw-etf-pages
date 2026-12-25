@@ -2,9 +2,9 @@
   "etf_ticker": "00991A",
   "as_of_date": "2026-12-24",
   "source": "fh_excel",
-  "fetched_at": "2026-12-25T00:05:06+08:00",
-  "raw_file": "00991A_2026-12-25_fh.xlsx",
-  "raw_file_hash": "8a57e193220442fdf29f139658777e3f75e39e3e9df1c1cd622bda7bf51dc334",
+  "fetched_at": "2026-12-26T00:12:33+08:00",
+  "raw_file": "00991A_2026-12-26_fh.xlsx",
+  "raw_file_hash": "6412ddcb90497e18a1e59703dd48f924cb41c534fcc5cd70484199e9dee3d983",
   "holdings_count": 50,
   "placeholder_count": 15,
   "meta": {
