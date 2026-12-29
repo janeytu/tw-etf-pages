@@ -1,6 +1,6 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-29T03:43:23+08:00",
+  "generated_at": "2026-12-30T00:56:41+08:00",
   "errors": [
     "00881: Cathay weights HTTP 403: https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?fundCode=CR",
     "00878: Cathay weights HTTP 403: https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?fundCode=CN"
