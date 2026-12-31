@@ -2,14 +2,14 @@
   "etf_ticker": "00987A",
   "as_of_date": "2026-12-30",
   "source": "zdsetf",
-  "fetched_at": "2026-12-31T00:47:17+08:00",
-  "raw_file": "00987A_2026-12-31_zdsetf.json",
-  "raw_file_hash": "fe3bc02f76992b52a97546e770d0133437ef92aa6dddc27c08f2f780b5d871f2",
+  "fetched_at": "2027-01-01T00:57:27+08:00",
+  "raw_file": "00987A_2027-01-01_zdsetf.json",
+  "raw_file_hash": "589e657f774ccd46b1693e9189558b69d5f6845682a79516ebaab435a69bb460",
   "holdings_count": 18,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.tsit.com.tw/ETF/Home/Pcf/00987A",
-    "fetched_at_upstream": "2026-12-30T12:20:29"
+    "fetched_at_upstream": "2026-12-31T12:20:41"
   },
   "holdings": [
     {
