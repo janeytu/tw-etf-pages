@@ -2,14 +2,14 @@
   "etf_ticker": "00408A",
   "as_of_date": "2026-12-31",
   "source": "zdsetf",
-  "fetched_at": "2027-01-01T00:57:27+08:00",
-  "raw_file": "00408A_2027-01-01_zdsetf.json",
-  "raw_file_hash": "d770dae2a978690ff4514c88bd9f47e7e9405e8e8b7c5cc241bcdec8eb8d836c",
+  "fetched_at": "2027-01-02T01:04:32+08:00",
+  "raw_file": "00408A_2027-01-02_zdsetf.json",
+  "raw_file_hash": "e62ce147e58d5637863dedcc598997e660246d83e6cc4023fc440d00c0b38a46",
   "holdings_count": 41,
   "placeholder_count": 0,
   "meta": {
     "source_url": "https://www.fsitc.com.tw/FundDetail.aspx?ID=183",
-    "fetched_at_upstream": "2026-12-31T12:51:48"
+    "fetched_at_upstream": "2027-01-01T12:49:42"
   },
   "holdings": [
     {
